@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <!-- Padrão de grid sutil (tech feel) -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-width="0.4" opacity="0.06"/>
+    </pattern>
+
+    <!-- Padrão de pontos -->
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" opacity="0.07"/>
+    </pattern>
+
+    <clipPath id="banner-clip">
+      <rect width="1280" height="640"/>
+    </clipPath>
+  </defs>
+
+  <!-- ─── FUNDO PRINCIPAL ─── -->
+  <rect width="1280" height="640" fill="#002776"/>
+
+  <!-- Camada de grid -->
+  <rect width="1280" height="640" fill="url(#grid)"/>
+
+  <!-- Bloco verde diagonal (elemento gráfico) -->
+  <polygon points="0,0 520,0 380,640 0,640" fill="#009C3B" opacity="0.18"/>
+
+  <!-- Bloco verde mais intenso à esquerda -->
+  <polygon points="0,0 280,0 140,640 0,640" fill="#009C3B" opacity="0.28"/>
+
+  <!-- Faixa amarela diagonal fina -->
+  <polygon points="280,0 320,0 180,640 140,640" fill="#FFDF00" opacity="0.55"/>
+
+  <!-- Dots à direita -->
+  <rect x="640" width="640" height="640" fill="url(#dots)"/>
+
+  <!-- ─── ÍCONE GRANDE — canto esquerdo-centro ─── -->
+  <g transform="translate(80, 160)">
+    <!-- Círculo verde -->
+    <circle cx="155" cy="155" r="148" fill="#009C3B"/>
+    <!-- Losango amarelo -->
+    <polygon points="155,35 262,155 155,275 48,155" fill="#FFDF00"/>
+    <!-- Disco azul -->
+    <circle cx="155" cy="155" r="80" fill="#002776"/>
+    <!-- Linha equador -->
+    <line x1="82" y1="155" x2="228" y2="155" stroke="#ffffff" stroke-width="2.5" opacity="0.3"/>
+    <!-- Estrelinhas decorativas -->
+    <circle cx="110" cy="138" r="3" fill="#ffffff" opacity="0.5"/>
+    <circle cx="200" cy="138" r="3" fill="#ffffff" opacity="0.5"/>
+    <circle cx="110" cy="172" r="3" fill="#ffffff" opacity="0.5"/>
+    <circle cx="200" cy="172" r="3" fill="#ffffff" opacity="0.5"/>
+    <!-- CIVIS -->
+    <text x="155" y="143" font-family="'Space Grotesk','Arial Black',sans-serif" font-weight="700" font-size="38" fill="#FFDF00" text-anchor="middle" dominant-baseline="central" letter-spacing="-0.5">CIVIS</text>
+    <!-- BR -->
+    <text x="155" y="183" font-family="'Space Grotesk','Arial Black',sans-serif" font-weight="700" font-size="38" fill="#ffffff" text-anchor="middle" dominant-baseline="central" letter-spacing="4">BR</text>
+  </g>
+
+  <!-- ─── NOME E TAGLINE ─── -->
+  <!-- CivisBR em grande -->
+  <text x="420" y="230" font-family="'Space Grotesk','Arial Black',sans-serif" font-weight="700" font-size="118" fill="#ffffff" dominant-baseline="central" letter-spacing="-3" opacity="0.97">Civis</text>
+  <text x="756" y="230" font-family="'Space Grotesk','Arial Black',sans-serif" font-weight="700" font-size="118" fill="#FFDF00" dominant-baseline="central" letter-spacing="-3">BR</text>
+
+  <!-- Linha amarela -->
+  <rect x="420" y="298" width="480" height="4" rx="2" fill="#FFDF00" opacity="0.9"/>
+
+  <!-- Tagline principal -->
+  <text x="420" y="352" font-family="'DM Sans','Arial',sans-serif" font-weight="400" font-size="32" fill="#ffffff" dominant-baseline="central" letter-spacing="3" opacity="0.85">DADOS PARA O CIDADÃO</text>
+
+  <!-- Descrição secundária -->
+  <text x="420" y="410" font-family="'DM Sans','Arial',sans-serif" font-weight="400" font-size="22" fill="#ffffff" dominant-baseline="central" opacity="0.55">Transparência pública com tecnologia · Sorocaba, SP</text>
+
+  <!-- ─── PROJETOS (cards no rodapé) ─── -->
+  <!-- Card 1: MedAudit SUS -->
+  <rect x="420" y="476" width="250" height="100" rx="10" fill="#ffffff" opacity="0.08"/>
+  <rect x="420" y="476" width="4" height="100" rx="2" fill="#FFDF00"/>
+  <text x="436" y="510" font-family="'Space Grotesk','Arial',sans-serif" font-weight="600" font-size="18" fill="#ffffff">MedAudit SUS</text>
+  <text x="436" y="536" font-family="'DM Sans','Arial',sans-serif" font-size="14" fill="#ffffff" opacity="0.55">Superfaturamento de medicamentos</text>
+  <text x="436" y="556" font-family="'DM Sans','Arial',sans-serif" font-size="13" fill="#009C3B" opacity="0.9">Python · IA · BPS/MS</text>
+
+  <!-- Card 2: RepaseSUS -->
+  <rect x="690" y="476" width="250" height="100" rx="10" fill="#ffffff" opacity="0.08"/>
+  <rect x="690" y="476" width="4" height="100" rx="2" fill="#009C3B"/>
+  <text x="706" y="510" font-family="'Space Grotesk','Arial',sans-serif" font-weight="600" font-size="18" fill="#ffffff">RepaseSUS</text>
+  <text x="706" y="536" font-family="'DM Sans','Arial',sans-serif" font-size="14" fill="#ffffff" opacity="0.55">Repasses federais em saúde</text>
+  <text x="706" y="556" font-family="'DM Sans','Arial',sans-serif" font-size="13" fill="#FFDF00" opacity="0.9">HTML · JS · GitHub Pages</text>
+
+  <!-- ─── ELEMENTOS DECORATIVOS DIREITA ─── -->
+  <!-- Círculos abstratos - tech feel -->
+  <circle cx="1100" cy="200" r="160" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.06"/>
+  <circle cx="1100" cy="200" r="110" fill="none" stroke="#009C3B" stroke-width="1.5" opacity="0.12"/>
+  <circle cx="1100" cy="200" r="65" fill="none" stroke="#FFDF00" stroke-width="2" opacity="0.18"/>
+  <circle cx="1100" cy="200" r="24" fill="#FFDF00" opacity="0.22"/>
+
+  <!-- Linhas de conexão (dados) -->
+  <line x1="960" y1="320" x2="1190" y2="420" stroke="#ffffff" stroke-width="1" opacity="0.08" stroke-dasharray="6 4"/>
+  <line x1="980" y1="100" x2="1190" y2="300" stroke="#009C3B" stroke-width="1" opacity="0.15" stroke-dasharray="6 4"/>
+  <line x1="1050" y1="380" x2="1240" y2="160" stroke="#FFDF00" stroke-width="1" opacity="0.1" stroke-dasharray="6 4"/>
+
+  <!-- Pontinhos dados -->
+  <circle cx="980" cy="440" r="4" fill="#009C3B" opacity="0.6"/>
+  <circle cx="1020" cy="420" r="3" fill="#FFDF00" opacity="0.5"/>
+  <circle cx="1060" cy="450" r="5" fill="#ffffff" opacity="0.2"/>
+  <circle cx="1100" cy="430" r="3" fill="#009C3B" opacity="0.5"/>
+  <circle cx="1140" cy="410" r="4" fill="#FFDF00" opacity="0.4"/>
+  <circle cx="1180" cy="440" r="3" fill="#ffffff" opacity="0.2"/>
+
+  <!-- ─── RODAPÉ ─── -->
+  <rect x="0" y="608" width="1280" height="32" fill="#000000" opacity="0.2"/>
+  <text x="40" y="624" font-family="'DM Sans','Arial',sans-serif" font-size="14" fill="#ffffff" opacity="0.4" dominant-baseline="central">github.com/civisBR</text>
+  <text x="640" y="624" font-family="'DM Sans','Arial',sans-serif" font-size="14" fill="#ffffff" opacity="0.4" dominant-baseline="central" text-anchor="middle">Lei de Acesso à Informação · Dados Abertos · Civic Tech</text>
+  <text x="1240" y="624" font-family="'DM Sans','Arial',sans-serif" font-size="14" fill="#ffffff" opacity="0.4" dominant-baseline="central" text-anchor="end">MIT License</text>
+</svg>

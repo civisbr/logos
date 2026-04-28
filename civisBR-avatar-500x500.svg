@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+  <defs>
+    <clipPath id="circle-clip">
+      <circle cx="250" cy="250" r="250"/>
+    </clipPath>
+  </defs>
+
+  <!-- Fundo azul Brasil -->
+  <rect width="500" height="500" fill="#002776"/>
+
+  <!-- Círculo verde externo -->
+  <circle cx="250" cy="250" r="220" fill="#009C3B"/>
+
+  <!-- Losango amarelo -->
+  <polygon points="250,68 432,250 250,432 68,250" fill="#FFDF00"/>
+
+  <!-- Disco azul central -->
+  <circle cx="250" cy="250" r="118" fill="#002776"/>
+
+  <!-- Linha do equador (detalhe da bandeira) -->
+  <line x1="140" y1="250" x2="360" y2="250" stroke="#ffffff" stroke-width="3" opacity="0.35"/>
+
+  <!-- Texto CIVIS -->
+  <text
+    x="250" y="232"
+    font-family="'Space Grotesk', 'Arial Black', sans-serif"
+    font-weight="700"
+    font-size="64"
+    fill="#FFDF00"
+    text-anchor="middle"
+    dominant-baseline="central"
+    letter-spacing="-1">CIVIS</text>
+
+  <!-- Texto BR -->
+  <text
+    x="250" y="298"
+    font-family="'Space Grotesk', 'Arial Black', sans-serif"
+    font-weight="700"
+    font-size="64"
+    fill="#ffffff"
+    text-anchor="middle"
+    dominant-baseline="central"
+    letter-spacing="4">BR</text>
+
+  <!-- Pontinhos decorativos (estrelas estilizadas) -->
+  <circle cx="178" cy="218" r="3.5" fill="#ffffff" opacity="0.5"/>
+  <circle cx="322" cy="218" r="3.5" fill="#ffffff" opacity="0.5"/>
+  <circle cx="178" cy="282" r="3.5" fill="#ffffff" opacity="0.5"/>
+  <circle cx="322" cy="282" r="3.5" fill="#ffffff" opacity="0.5"/>
+  <circle cx="250" cy="175" r="2.5" fill="#ffffff" opacity="0.35"/>
+  <circle cx="250" cy="325" r="2.5" fill="#ffffff" opacity="0.35"/>
+</svg>

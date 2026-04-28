@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+
+  <!-- Fundo branco/limpo -->
+  <rect width="1200" height="400" fill="#f5f8f2"/>
+
+  <!-- Barra lateral verde -->
+  <rect width="8" height="400" fill="#009C3B"/>
+
+  <!-- Ícone circular — lado esquerdo -->
+  <!-- Círculo verde -->
+  <circle cx="200" cy="200" r="148" fill="#009C3B"/>
+  <!-- Losango amarelo -->
+  <polygon points="200,82 294,200 200,318 106,200" fill="#FFDF00"/>
+  <!-- Disco azul -->
+  <circle cx="200" cy="200" r="78" fill="#002776"/>
+  <!-- Linha equador -->
+  <line x1="130" y1="200" x2="270" y2="200" stroke="#ffffff" stroke-width="2" opacity="0.3"/>
+  <!-- CIVIS no ícone -->
+  <text x="200" y="188" font-family="'Space Grotesk','Arial Black',sans-serif" font-weight="700" font-size="30" fill="#FFDF00" text-anchor="middle" dominant-baseline="central" letter-spacing="-0.5">CIVIS</text>
+  <!-- BR no ícone -->
+  <text x="200" y="220" font-family="'Space Grotesk','Arial Black',sans-serif" font-weight="700" font-size="30" fill="#ffffff" text-anchor="middle" dominant-baseline="central" letter-spacing="3">BR</text>
+
+  <!-- Divisor vertical -->
+  <line x1="388" y1="100" x2="388" y2="300" stroke="#009C3B" stroke-width="2" opacity="0.4"/>
+
+  <!-- Nome principal -->
+  <text x="430" y="172" font-family="'Space Grotesk','Arial Black',sans-serif" font-weight="700" font-size="96" fill="#002776" dominant-baseline="central" letter-spacing="-2">Civis</text>
+  <text x="700" y="172" font-family="'Space Grotesk','Arial Black',sans-serif" font-weight="700" font-size="96" fill="#009C3B" dominant-baseline="central" letter-spacing="-2">BR</text>
+
+  <!-- Tagline -->
+  <text x="432" y="264" font-family="'DM Sans','Arial',sans-serif" font-weight="400" font-size="28" fill="#5b6472" dominant-baseline="central" letter-spacing="2">DADOS PARA O CIDADÃO</text>
+
+  <!-- Linha decorativa abaixo do nome -->
+  <rect x="432" y="230" width="360" height="3" rx="2" fill="#FFDF00"/>
+
+  <!-- Rodapé direito — slogan secundário -->
+  <text x="1170" y="356" font-family="'DM Sans','Arial',sans-serif" font-weight="400" font-size="18" fill="#009C3B" text-anchor="end" opacity="0.8">transparência · tecnologia · civismo</text>
+
+  <!-- Detalhe: três pontinhos cor bandeira no canto direito -->
+  <circle cx="1120" cy="80" r="18" fill="#002776" opacity="0.08"/>
+  <circle cx="1155" cy="60" r="12" fill="#009C3B" opacity="0.12"/>
+  <circle cx="1145" cy="95" r="8"  fill="#FFDF00" opacity="0.5"/>
+</svg>
